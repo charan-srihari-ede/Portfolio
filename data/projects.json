@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Portfolio Website",
+    "description": "Responsive portfolio website using HTML CSS and JavaScript.",
+    "image": "./images/projects/project1.png",
+    "link": "https://github.com/yourusername/project"
+  },
+
+  {
+    "title": "Loan Calculator App",
+    "description": "Android application with Firebase integration.",
+    "image": "./images/projects/project2.png",
+    "link": "https://github.com/yourusername/project2"
+  },
+  {
+    "title": "Loan Calculator App",
+    "description": "Android application with Firebase integration.",
+    "image": "./images/projects/project2.png",
+    "link": "https://github.com/yourusername/project2"
+  },
+  {
+    "title": "Loan Calculator App",
+    "description": "Android application with Firebase integration.",
+    "image": "./images/projects/project2.png",
+    "link": "https://github.com/yourusername/project2"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "Responsive portfolio website using HTML CSS and JavaScript.",
+    "image": "./images/projects/project1.png",
+    "link": "https://github.com/yourusername/project"
+  },
+
+  {
+    "title": "Loan Calculator App",
+    "description": "Android application with Firebase integration.",
+    "image": "./images/projects/project2.png",
+    "link": "https://github.com/yourusername/project2"
+  }
+]

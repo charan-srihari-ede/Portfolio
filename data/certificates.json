@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Programming, Data Structures and algorithms using Python",
+    "platform": "NPTEL",
+    "certificate": "images/certificates/Python_NPTEL.jpg"
+  },
+  {
+    "name": "Certified on JavaScript Essentials",
+    "platform": "CISCO NETWORKING ACADEMY",
+    "certificate": "images/certificates/JavaScript_Essentials.jpg"
+  },
+   {
+    "name": "certified on Angular (Basics)",
+    "platform": "HackerRank",
+    "certificate": "images/certificates/angular.jpg"
+  }
+  ,
+  {
+    "name": "Certified on SQL (intermidiate)",
+    "platform": "HackerRank",
+    "certificate": "images/certificates/SQL.jpg"
+  },
+
+  {
+    "name": "ESG Virtual Experience Program",
+    "platform": "TCS through FORAGE",
+    "certificate": "images/certificates/esg.png"
+  },
+   {
+    "name": "Cloud computing",
+    "platform": "NPTEL",
+    "certificate": "images/certificates/Cloud_computing.jpg"
+  },
+   {
+    "name": "Software Testing",
+    "platform": "NPTEL",
+    "certificate": "images/certificates/Software_Testing.jpg"
+  },
+  {
+    "name": "Business English Certificate Vantage",
+    "platform": "CAMBRIDGE UNIVERSITY",
+    "certificate": "images/certificates/bec_certificate.jpg"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "company": "Deloitte. <br> <i style = ' font-size:small;'>Analyst</i>",
+    "role": "Hyderabad, India",
+    "duration": "Nov 2025 - Present",
+    "description": "Role: SmartComm Developer"
+  },
+  {
+    "company": "Deloitte.<br><i style = ' font-size:small;'>Analyst Trainee</i>",
+    "role": "Hyderabad, India",
+    "duration": "Nov 2024 - Nov 2025",
+    "description": "Role: GhostDraft Developer/ SmartComm Developer"
+  },
+  {
+    "company": "Vignan University<br><i style = ' font-size:small;'>Software Developer Intern, Internship</i>",
+    "role": "Guntur, India",
+    "duration": "Jul 2023 - Jul 2024",
+    "description": "Role: Web Developer"
+  }
+]

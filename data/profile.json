@@ -1,0 +1,50 @@
+{
+  "name": "Charan Sri Hari Ede",
+  "company": "Analyst - Deloitte, India",
+  "intro": "CCM | SmartComm | GhostDraft Developer",
+  "bio": "Charan is a Software Developer with experience in the insurance domain, specializing in dynamic template design, business logic implementation, and compliance-driven solutions. Worked on enterprise projects including SmartComm and GhostDraft, focusing on building scalable, data-driven customer communication templates and enhancing document generation workflows. Skilled in translating complex business requirements into efficient, user-friendly solutions while ensuring regulatory and compliance standards are met. Passionate about creating clean, reliable, and impactful digital experiences through innovative development practices.",
+
+  "email": "charanede18@gmail.com",
+  "mobile": "+91 6304393058",
+
+  "resume": "./resume/resume.pdf",
+
+  "skills": [
+    "SmartComm",
+    "GhostDraft",
+    "JavaScript",
+    "CCM",
+    "HTML",
+    "CSS",
+    "JSP","Firebase",
+    "MySQL","Java",
+    "Android App development",
+    "Bootstrap",
+    "XML",
+    "Web development",
+    "PhP",
+    "SQLite",
+    "Angular","Team Work",
+    "Android Studio",
+    "Problem Solving","Python", 
+    "Mobile application development"
+  ],
+
+  "education": [
+    {
+      "college": " VIGNAN UNIVERSITY (2020 - 2024)",
+      "degree": "📍Guntur, India<br>Computer Science And Engineering (B.Tech)",
+      "year": "<b>Grade:</b> 8.91 SGPA"
+    },
+    {
+      "college": "SRI CHAITANYA JUNIOR COLLEGE (2018 - 2020)",
+      "degree": "📍Machilipatnam, India<br>M.P.C (Intermediate)",
+      "year": "<b>Grade:</b> 9.59 CGPA"
+    },
+    {
+      "college": "SRI CHAITANYA SCHOOL (2017 - 2018)",
+      "degree": "📍Machilipatnam, India<br>10th Standard",
+      "year": "<b>Grade:</b> 9.7 CGPA"
+    }
+  ]
+}
