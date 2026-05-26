@@ -7,22 +7,22 @@
   },
 
   {
-    "title": "Loan Calculator App",
-    "description": "Android application with Firebase integration.",
-    "image": "./images/projects/project2.png",
-    "link": "https://github.com/yourusername/project2"
+    "title": "College Information Management Application",
+    "description": "An android application for managing student notices, college-related information, and providing easy access to pdf and ppt files.",
+    "image": "images/projects/clms.jpeg",
+    "link": "https://github.com/charan-srihari-ede/College-information-management-application"
   },
   {
-    "title": "Loan Calculator App",
-    "description": "Android application with Firebase integration.",
-    "image": "./images/projects/project2.png",
-    "link": "https://github.com/yourusername/project2"
+    "title": "Airport Management System",
+    "description": "Airport Management System is a web application, developed to maintain the details of passengers, flight details in an airport.",
+    "image": "images/projects/ams.jpeg",
+    "link": "https://github.com/charan-srihari-ede/Airline_management_system"
   },
   {
-    "title": "Loan Calculator App",
-    "description": "Android application with Firebase integration.",
-    "image": "./images/projects/project2.png",
-    "link": "https://github.com/yourusername/project2"
+    "title": "Quizzer",
+    "description": "An android quiz app for conducting quizzes and easy management of results for universitiy/college students.",
+    "image": "images/projects/quizzer.jpeg",
+    "link": "https://github.com/charan-srihari-ede/Quizzer"
   },
   {
     "title": "Portfolio Website",

@@ -154,7 +154,7 @@ async function loadProjects() {
 
             <div class="project-overlay">
                 <h3>${project.title}</h3>
-                <p>${project.description}</p>
+                <p style="font-size:smaller;">${project.description}</p>
                 <a href="${project.link}" target="_blank">
                     View Project
                 </a>
