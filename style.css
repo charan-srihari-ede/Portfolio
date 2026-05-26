@@ -317,6 +317,9 @@ body.light-mode .certificate-card {
     text-align: center;
     padding: 20px;
 }
+body.light-mode .project-overlay{
+    background: rgba(255, 255, 255);
+}
 
 .project-card:hover .project-overlay {
     opacity: 1;
